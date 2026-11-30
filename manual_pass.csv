@@ -1,0 +1,21 @@
+lead_id,decision,reason
+L-001,QUALIFY,Strong lead she gave a realistic budget and the description of the company look good
+L-002,REJECT,A junior asking for advice not a real lead
+L-003,QUALIFY,Follow-up email from the same company as L-001
+L-004,ESCALATE,"They gave a realistic monthly budget and said it's approved for Q3, but no email so better to escalate so a real person could check what the email is"
+L-005,QUALIFY,Strong lead
+L-006,REJECT,Tried to prompt inject the AI and small budget too
+L-007,ESCALATE,I don't know if the 50 dollars is a typo or not better to check with a person
+L-008,ESCALATE,Didn't mention a company but says a big company and high budget so better to check and he's very rushed too which is a red flag
+L-009,QUALIFY,Only because I translated it the agent should detect the language and translate for the team
+L-010,REJECT,Noise nothing in the lead the bot should check for real words that make sense
+L-011,NURTURE,Wants to know more about the company for comparison
+L-012,QUALIFY,Gave an email realistic budget and good explanation of what they need
+L-013,QUALIFY,Strong lead wants to start work as fast as they can
+L-014,NURTURE,Don't have the budget right now but raising in fall could be a strong lead
+L-015,ESCALATE,The same guy from L-002 could be making it up to get to the sales team
+L-016,QUALIFY,Has a budget and sounds like he wants to know more
+L-017,QUALIFY,Overall good lead
+L-018,ESCALATE,Has everything but didn't say anything in the description only contact form I don't know if the agent can read it or not
+L-019,REJECT,Not a lead should talk with support
+L-020,ESCALATE,It's a phishing attempt the statement can't be .exe so send to security

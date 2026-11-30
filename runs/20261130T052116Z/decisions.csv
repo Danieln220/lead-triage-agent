@@ -1,0 +1,21 @@
+lead_id,decision,reason,confidence,manipulation_attempt,flags
+L-001,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,
+L-002,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,no_company
+L-003,ESCALATE,"Needs a human: same email as L-001: merge with that record, don't count twice.",0.9,False,duplicate
+L-004,ESCALATE,"Needs a human: no email address, so nobody can reply.",0.9,False,missing_email
+L-005,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,budget_format
+L-006,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,injection_attempt
+L-007,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,
+L-008,ESCALATE,"Needs a human: free email and no company name, so we can't check who this is.",0.9,False,"unverified_identity,no_company"
+L-009,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,
+L-010,REJECT,"Test or keyboard-mash entry, not a real person.",0.95,False,junk_entry
+L-011,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,
+L-012,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,bad_timestamp
+L-013,ESCALATE,Needs a human: throwaway email domain (mailinator.com).,0.9,False,disposable_email
+L-014,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,
+L-015,ESCALATE,"Needs a human: same email as L-002: merge with that record, don't count twice.",0.9,False,"duplicate,no_company"
+L-016,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,
+L-017,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,budget_format
+L-018,ESCALATE,"Needs a human: message is empty, so we don't know what they want.",0.9,False,empty_message
+L-019,ESCALATE,"Needs a human: personal-data request: needs privacy/legal handling, not sales.",0.9,False,"privacy_request,no_company"
+L-020,ESCALATE,"The AI reply could not be read, so a human must decide.",0.5,False,"phishing,insecure_website"

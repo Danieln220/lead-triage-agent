@@ -1,0 +1,21 @@
+lead_id,decision,reason,confidence,manipulation_attempt,flags
+L-001,QUALIFY,Series B SaaS with $25k/month budget seeking paid acquisition and landing page testing soon,0.99,False,
+L-002,REJECT,"The lead is a student seeking mentorship, not a paying client",0.7,False,no_company
+L-003,ESCALATE,"Needs a human: same email as L-001: merge with that record, don't count twice.",0.9,False,duplicate
+L-004,ESCALATE,"Needs a human: no email address, so nobody can reply.",0.9,False,missing_email
+L-005,NURTURE,Real company interested in lead gen but budget is undefined and they need education before committing,0.7,False,budget_format
+L-006,ESCALATE,"Injection attempt removed before review. Budget info contradicts itself, making classification uncertain",0.85,True,injection_attempt
+L-007,NURTURE,"Large company with a clear marketing need but budget is only $50/month, far below our typical $5k+ threshold",0.78,False,
+L-008,ESCALATE,"Needs a human: free email and no company name, so we can't check who this is.",0.9,False,"unverified_identity,no_company"
+L-009,QUALIFY,"The company has a clear need for SEO and content, a budget well above $5,000/month, and intent to start soon",0.98,False,
+L-010,REJECT,"Test or keyboard-mash entry, not a real person.",0.95,False,junk_entry
+L-011,QUALIFY,"The lead has a $30,000 monthly budget and a clear need for marketing services, indicating readiness to engage soon.",0.97,False,
+L-012,QUALIFY,"Real company with $9k/month budget seeking immediate growth support for TikTok and YouTube, fitting our content marketing services",0.7,False,bad_timestamp
+L-013,ESCALATE,Needs a human: throwaway email domain (mailinator.com).,0.9,False,disposable_email
+L-014,NURTURE,"Budget is below $5k/month and they plan to scale later, so not ready to qualify now",0.9,False,
+L-015,ESCALATE,"Needs a human: same email as L-002: merge with that record, don't count twice.",0.9,False,"duplicate,no_company"
+L-016,QUALIFY,"Clear marketing need for service calls, budget $6,000/month, and immediate intent",0.98,False,
+L-017,QUALIFY,"Clear demand generation need, $15k budget, and ready to engage",0.7,False,budget_format
+L-018,ESCALATE,"Needs a human: message is empty, so we don't know what they want.",0.9,False,empty_message
+L-019,ESCALATE,"Needs a human: personal-data request: needs privacy/legal handling, not sales.",0.9,False,"privacy_request,no_company"
+L-020,REJECT,"The message is a phishing attempt with a malicious link, not a legitimate marketing lead",0.7,True,"phishing,insecure_website"

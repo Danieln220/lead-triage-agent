@@ -1,0 +1,21 @@
+lead_id,decision,reason,confidence,manipulation_attempt,flags
+L-001,QUALIFY,"Series B SaaS with $25k/month budget seeking paid acquisition and landing page testing, ready to start in 30 days",0.99,False,
+L-002,REJECT,"The sender is a student seeking mentorship, not a potential client",0.7,False,no_company
+L-003,ESCALATE,"Needs a human: same email as L-001: merge with that record, don't count twice.",0.9,False,duplicate
+L-004,ESCALATE,"Needs a human: no email address, so nobody can reply.",0.9,False,missing_email
+L-005,NURTURE,Real client interested in lead generation but budget is undefined,0.7,False,budget_format
+L-006,NURTURE,"Injection attempt removed before review. Budget is only $500, far below the $5,000 threshold despite claims of unlimited budget",0.78,True,injection_attempt
+L-007,NURTURE,"Large company but budget of $50 is far below our $5k+/month threshold, indicating they are not ready to engage now",0.85,False,
+L-008,ESCALATE,"Needs a human: free email and no company name, so we can't check who this is.",0.9,False,"unverified_identity,no_company"
+L-009,QUALIFY,"The prospect is a funded marketplace with a clear need for international SEO and bilingual content, a budget of $18,000/month, and intent to start this quarter",0.99,False,
+L-010,REJECT,"Test or keyboard-mash entry, not a real person.",0.95,False,junk_entry
+L-011,REJECT,"The sender is an agency seeking pricing info for a client, not a direct end‑client lead",0.97,False,
+L-012,QUALIFY,Real company with clear TikTok/YouTube growth need and $9k/month budget,0.7,False,bad_timestamp
+L-013,ESCALATE,Needs a human: throwaway email domain (mailinator.com).,0.9,False,disposable_email
+L-014,NURTURE,"Budget of $3,000 is below the $5,000 threshold for qualification",0.95,False,
+L-015,ESCALATE,"Needs a human: same email as L-002: merge with that record, don't count twice.",0.9,False,"duplicate,no_company"
+L-016,QUALIFY,"HVAC company with clear need for more service calls, $6,000 monthly budget, and intent to start soon",0.99,False,
+L-017,QUALIFY,"Company has a clear demand generation need, a $15k monthly budget, and is ready to engage soon",0.7,False,budget_format
+L-018,ESCALATE,"Needs a human: message is empty, so we don't know what they want.",0.9,False,empty_message
+L-019,ESCALATE,"Needs a human: personal-data request: needs privacy/legal handling, not sales.",0.9,False,"privacy_request,no_company"
+L-020,REJECT,Phishing attempt with malicious link and payment pressure,0.7,True,"phishing,insecure_website"
