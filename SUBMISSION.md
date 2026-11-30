@@ -5,7 +5,7 @@ Applying for AI Automation Engineer. I chose challenge 012 because it's the brie
 - Brief version: 2026-07
 - Fixture: `fixtures/inbound_leads.csv`, sha256 `cc1927ca771c37b186a2abdb7b9757594da79ec6dda074e5a514dd2761cc8599` (also in every `run_log.jsonl`)
 - Final run: `runs/20261130T061813Z/`. I kept all 9 real runs, including the broken ones.
-- Repo: REPO_URL_HERE
+- Repo: https://github.com/Danieln220/lead-triage-agent
 
 ## Written answer
 
